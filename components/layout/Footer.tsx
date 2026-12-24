@@ -52,9 +52,9 @@ export default function Footer() {
               className="text-xs leading-relaxed mb-5"
               style={{ color: "var(--color-muted)" }}
             >
-              Technical surveillance countermeasures across India: hidden cameras,
-              listening devices and GPS trackers found, documented and reported.
-              Led by the World Association of Detectives Investigator of the Year 2026.
+              Technical surveillance countermeasures in India and Dubai: hidden
+              cameras, listening devices and GPS trackers found and documented. Led by
+              the World Association of Detectives Investigator of the Year 2026.
             </p>
 
             {/* Profiles. Order, labels and URLs come from lib/site-entity.ts, which also
@@ -224,9 +224,9 @@ export default function Footer() {
                   className="text-sm"
                   style={{ color: "var(--color-muted)" }}
                 >
-                  Pan-India Service
+                  India and Dubai
                   <br />
-                  Mumbai · Delhi · Bengaluru · Jaipur
+                  Delhi · Mumbai · Bengaluru · Dubai
                 </span>
               </div>
             </div>

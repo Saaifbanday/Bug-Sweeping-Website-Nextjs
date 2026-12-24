@@ -132,7 +132,7 @@ export default function ServicesPage() {
                 <div key={s.title} className="card p-7">
                   <div
                     className="w-10 h-10 rounded-full flex items-center justify-center text-sm font-bold mb-5"
-                    style={{ backgroundColor: "rgba(230,57,70,0.12)", color: "var(--color-accent)" }}
+                    style={{ backgroundColor: "rgba(201,164,92,0.12)", color: "var(--color-accent)" }}
                   >
                     {String(i + 1).padStart(2, "0")}
                   </div>
@@ -210,7 +210,7 @@ export default function ServicesPage() {
                 >
                   <div
                     className="text-6xl font-black mb-5 leading-none select-none"
-                    style={{ color: "rgba(230,57,70,0.12)" }}
+                    style={{ color: "rgba(201,164,92,0.12)" }}
                   >
                     {item.step}
                   </div>

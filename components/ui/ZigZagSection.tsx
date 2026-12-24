@@ -54,8 +54,8 @@ export default function ZigZagSection({ items, bgAlternate = false }: ZigZagSect
                         <div
                           className="w-16 h-16 rounded-full flex items-center justify-center text-2xl"
                           style={{
-                            backgroundColor: "rgba(230,57,70,0.1)",
-                            border: "1px dashed rgba(230,57,70,0.3)",
+                            backgroundColor: "rgba(201,164,92,0.1)",
+                            border: "1px dashed rgba(201,164,92,0.3)",
                           }}
                         >
                           📸

@@ -429,8 +429,8 @@ export default function AboutPage() {
               className="mt-10 rounded-xl p-8 flex flex-col sm:flex-row items-center justify-between gap-4"
               style={{
                 background:
-                  "linear-gradient(135deg, rgba(230,57,70,0.1) 0%, rgba(230,57,70,0.04) 100%)",
-                border: "1px solid rgba(230,57,70,0.25)",
+                  "linear-gradient(135deg, rgba(201,164,92,0.1) 0%, rgba(201,164,92,0.04) 100%)",
+                border: "1px solid rgba(201,164,92,0.25)",
               }}
             >
               <div>

@@ -105,7 +105,7 @@ export default function ContactPage() {
                     >
                       <div
                         className="w-11 h-11 rounded-lg flex items-center justify-center shrink-0"
-                        style={{ backgroundColor: "rgba(230,57,70,0.12)" }}
+                        style={{ backgroundColor: "rgba(201,164,92,0.12)" }}
                       >
                         <Icon size={20} style={{ color: "var(--color-accent)" }} />
                       </div>
@@ -134,8 +134,8 @@ export default function ContactPage() {
                 <div
                   className="rounded-xl p-6 flex items-start gap-4"
                   style={{
-                    background: "linear-gradient(135deg, rgba(230,57,70,0.1) 0%, rgba(230,57,70,0.04) 100%)",
-                    border: "1px solid rgba(230,57,70,0.25)",
+                    background: "linear-gradient(135deg, rgba(201,164,92,0.1) 0%, rgba(201,164,92,0.04) 100%)",
+                    border: "1px solid rgba(201,164,92,0.25)",
                   }}
                 >
                   <Shield size={22} style={{ color: "var(--color-accent)", flexShrink: 0, marginTop: "2px" }} />
@@ -176,7 +176,7 @@ export default function ContactPage() {
                 >
                   <div
                     className="text-5xl font-black mb-5 leading-none select-none"
-                    style={{ color: "rgba(230,57,70,0.15)" }}
+                    style={{ color: "rgba(201,164,92,0.15)" }}
                   >
                     {item.step}
                   </div>

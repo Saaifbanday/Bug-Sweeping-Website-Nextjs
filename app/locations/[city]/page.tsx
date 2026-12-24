@@ -181,7 +181,7 @@ export default async function CityPage({
                   <div className="flex items-center gap-3 mb-6">
                     <div
                       className="w-10 h-10 rounded-lg flex items-center justify-center"
-                      style={{ backgroundColor: "rgba(230,57,70,0.12)" }}
+                      style={{ backgroundColor: "rgba(201,164,92,0.12)" }}
                     >
                       <MapPin size={18} style={{ color: "var(--color-accent)" }} />
                     </div>
@@ -264,7 +264,7 @@ export default async function CityPage({
                 >
                   <div
                     className="text-5xl font-black mb-5 leading-none select-none"
-                    style={{ color: "rgba(230,57,70,0.15)" }}
+                    style={{ color: "rgba(201,164,92,0.15)" }}
                   >
                     {item.step}
                   </div>

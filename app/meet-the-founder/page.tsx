@@ -128,14 +128,14 @@ export default function PortfolioPage() {
         <div
           className="absolute inset-0 opacity-[0.04]"
           style={{
-            backgroundImage: "radial-gradient(circle at 2px 2px, #e63946 1px, transparent 0)",
+            backgroundImage: "radial-gradient(circle at 2px 2px, #c9a45c 1px, transparent 0)",
             backgroundSize: "40px 40px",
           }}
         />
         <div
           className="absolute top-0 left-1/4 w-96 h-96 rounded-full pointer-events-none"
           style={{
-            background: "radial-gradient(circle, rgba(230,57,70,0.12) 0%, transparent 70%)",
+            background: "radial-gradient(circle, rgba(201,164,92,0.12) 0%, transparent 70%)",
             transform: "translateY(-50%)",
           }}
         />
@@ -236,18 +236,18 @@ export default function PortfolioPage() {
       <section
         className="py-14"
         style={{
-          background: "linear-gradient(135deg, var(--color-accent) 0%, #c1121f 100%)",
+          background: "linear-gradient(135deg, var(--color-accent) 0%, #a8843f 100%)",
         }}
       >
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-2 lg:grid-cols-4 gap-6 sm:gap-8">
             {stats.map(({ icon: Icon, value, label }) => (
               <div key={label} className="text-center">
-                <Icon size={26} style={{ color: "#fff", margin: "0 auto 0.75rem" }} />
-                <div className="text-lg md:text-xl font-black mb-1" style={{ color: "#fff" }}>
+                <Icon size={26} style={{ color: "var(--color-on-accent)", margin: "0 auto 0.75rem" }} />
+                <div className="text-lg md:text-xl font-black mb-1" style={{ color: "var(--color-on-accent)" }}>
                   {value}
                 </div>
-                <div className="text-sm font-medium" style={{ color: "rgba(255,255,255,0.8)" }}>
+                <div className="text-sm font-medium" style={{ color: "rgba(11,18,34,0.82)" }}>
                   {label}
                 </div>
               </div>

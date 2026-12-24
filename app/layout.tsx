@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Inter } from "next/font/google";
+import { Inter, Playfair_Display } from "next/font/google";
 import "./globals.css";
 import { siteEntityGraph } from "@/lib/site-entity";
 import { serializeJsonLd } from "@/lib/json-ld";
@@ -7,6 +7,14 @@ import { serializeJsonLd } from "@/lib/json-ld";
 const inter = Inter({
   variable: "--font-inter",
   subsets: ["latin"],
+  display: "swap",
+});
+
+// Display serif for section titles and the home page headline only; body copy stays in Inter.
+const display = Playfair_Display({
+  variable: "--font-display-serif",
+  subsets: ["latin"],
+  weight: ["500", "600", "700"],
   display: "swap",
 });
 
@@ -52,7 +60,7 @@ export default function RootLayout({
   children,
 }: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html lang="en" data-scroll-behavior="smooth" className={`${inter.variable} h-full`}>
+    <html lang="en" data-scroll-behavior="smooth" className={`${inter.variable} ${display.variable} h-full`}>
       <head>
         {/* Sitewide identity graph: Organization, WebSite and the founder Person, so the
             @id references used by page-level graphs resolve on every route. */}

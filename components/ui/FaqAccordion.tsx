@@ -25,7 +25,7 @@ export default function FaqAccordion({ items }: { items: FaqItem[] }) {
             className="rounded-xl overflow-hidden"
             style={{
               backgroundColor: "var(--bg-card)",
-              border: `1px solid ${isOpen ? "rgba(230,57,70,0.35)" : "var(--color-border)"}`,
+              border: `1px solid ${isOpen ? "rgba(201,164,92,0.35)" : "var(--color-border)"}`,
               transition: "border-color 0.4s cubic-bezier(0.4, 0, 0.2, 1)",
             }}
           >

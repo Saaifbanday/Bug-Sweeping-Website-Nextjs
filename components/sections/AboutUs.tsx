@@ -52,8 +52,8 @@ export default function AboutUs() {
               <div
                 className="rounded-full p-6"
                 style={{
-                  backgroundColor: "rgba(230,57,70,0.1)",
-                  border: "1px solid rgba(230,57,70,0.2)",
+                  backgroundColor: "rgba(201,164,92,0.1)",
+                  border: "1px solid rgba(201,164,92,0.2)",
                 }}
               >
                 <Shield size={56} style={{ color: "var(--color-accent)" }} />
@@ -185,7 +185,7 @@ export default function AboutUs() {
             {/* Image placeholder */}
             <div
               className="relative min-h-64 lg:min-h-full flex items-center justify-center"
-              style={{ backgroundColor: "rgba(230,57,70,0.04)" }}
+              style={{ backgroundColor: "rgba(201,164,92,0.04)" }}
             >
               <div className="text-center p-8">
                 <p

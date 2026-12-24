@@ -61,6 +61,9 @@ export default function Header() {
         className="hidden md:block py-2 px-4"
       >
         <div className="max-w-7xl mx-auto flex items-center justify-end gap-6">
+          <span className="mr-auto eyebrow" style={{ fontSize: "0.6875rem" }}>
+            India · Dubai <span style={{ color: "var(--color-muted)", letterSpacing: "0.12em" }}>| Investigator of the Year 2026, W.A.D.</span>
+          </span>
           <a
             href="mailto:info@advancedetectiveagency.com"
             className="flex items-center gap-2 text-sm"

@@ -19,6 +19,9 @@ Publication rule: see SKILL.md Section 1A. Seeded 19 September 2026 from the ski
 | 12a | 24/7 emergency availability | Organization | site copy, owner confirmation 4 Oct 2026 | self-reported, owner confirmed | 2026-10-04 | Confirmed by the owner on 4 Oct 2026 and restored on /contact (title, meta description, availability card and heading). Do not extend it to a response-time or arrival-time promise, which was not confirmed. |
 | 12b | Unmarked vehicles, plain-clothes operatives, NDA from the first call, written report after every sweep | Organization | site copy | self-reported, NOT confirmed | 2026-10-04 | Put to the owner on 4 Oct 2026 and not selected. Removed from live copy and must stay out until confirmed. |
 | 13 | Physical office addresses | Organization | none | unresolved | 2026-09-19 | No addresses, no LocalBusiness schema. |
+| 14 | Bug sweeping assignments in Dubai, delivered through a licensed local partner firm (UAE) | Organization | owner confirmation, 25 Dec 2026 (in-session answer) | self-reported, owner confirmed | 2026-12-25 | "Assignments in Dubai are delivered through a licensed local partner firm." Never claim a Dubai office, a Dubai address, a UAE trade licence or SIRA approval held by this firm, and never name the partner. No Dubai LocalBusiness schema; Dubai appears only as areaServed. |
+| 15 | Dubai enquiries use the India number +91 888 273 2221 and WhatsApp; there is no UAE (+971) number | Organization | owner confirmation, 25 Dec 2026 | self-reported, owner confirmed | 2026-12-25 | "From the UAE, call or message +91 888 273 2221." |
+| 16 | W.A.D. established 1925 | W.A.D. | engraved on the 2026 award and printed on the 2026 attendance certificate (public/portfolio) | first-party documentary | 2026-12-25 | "World Association of Detectives, established 1925" |
 
 Profile URL: https://www.bugsweepingtscm.com/meet-the-founder
 

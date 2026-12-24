@@ -136,9 +136,9 @@ export default async function BlogPostPage({
               <span
                 className="flex items-center gap-1.5 text-xs font-semibold px-3 py-1 rounded-full"
                 style={{
-                  backgroundColor: "rgba(230,57,70,0.1)",
+                  backgroundColor: "rgba(201,164,92,0.1)",
                   color: "var(--color-accent)",
-                  border: "1px solid rgba(230,57,70,0.2)",
+                  border: "1px solid rgba(201,164,92,0.2)",
                 }}
               >
                 <Tag size={10} />
@@ -232,8 +232,8 @@ export default async function BlogPostPage({
             <div
               className="mt-14 rounded-2xl p-8"
               style={{
-                background: "linear-gradient(135deg, rgba(230,57,70,0.1) 0%, rgba(230,57,70,0.04) 100%)",
-                border: "1px solid rgba(230,57,70,0.25)",
+                background: "linear-gradient(135deg, rgba(201,164,92,0.1) 0%, rgba(201,164,92,0.04) 100%)",
+                border: "1px solid rgba(201,164,92,0.25)",
               }}
             >
               <h3

@@ -17,7 +17,7 @@ export default function HoverCard({
       style={style}
       onMouseEnter={(e) => {
         const el = e.currentTarget as HTMLElement;
-        el.style.borderColor = "rgba(230,57,70,0.35)";
+        el.style.borderColor = "rgba(201,164,92,0.35)";
         el.style.transform = "translateY(-4px)";
         el.style.boxShadow = "0 16px 40px rgba(0,0,0,0.3)";
       }}

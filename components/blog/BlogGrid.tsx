@@ -20,7 +20,7 @@ export default function BlogGrid({ posts }: { posts: BlogPost[] }) {
           }}
           onMouseEnter={(e) => {
             const el = e.currentTarget as HTMLElement;
-            el.style.borderColor = "rgba(230,57,70,0.35)";
+            el.style.borderColor = "rgba(201,164,92,0.35)";
             el.style.transform = "translateY(-4px)";
             el.style.boxShadow = "0 16px 40px rgba(0,0,0,0.3)";
           }}
@@ -50,9 +50,9 @@ export default function BlogGrid({ posts }: { posts: BlogPost[] }) {
               <span
                 className="flex items-center gap-1.5 text-xs font-semibold px-3 py-1 rounded-full"
                 style={{
-                  backgroundColor: "rgba(230,57,70,0.1)",
+                  backgroundColor: "rgba(201,164,92,0.1)",
                   color: "var(--color-accent)",
-                  border: "1px solid rgba(230,57,70,0.2)",
+                  border: "1px solid rgba(201,164,92,0.2)",
                 }}
               >
                 <Tag size={10} />

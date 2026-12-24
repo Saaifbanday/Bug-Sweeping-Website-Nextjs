@@ -21,7 +21,7 @@ export default function PageHero({ label, title, subtitle, breadcrumbs }: PageHe
       <div
         className="absolute inset-0 opacity-[0.04]"
         style={{
-          backgroundImage: "radial-gradient(circle at 2px 2px, #e63946 1px, transparent 0)",
+          backgroundImage: "radial-gradient(circle at 2px 2px, #c9a45c 1px, transparent 0)",
           backgroundSize: "40px 40px",
         }}
       />
@@ -29,7 +29,7 @@ export default function PageHero({ label, title, subtitle, breadcrumbs }: PageHe
       <div
         className="absolute top-0 left-1/4 w-96 h-96 rounded-full pointer-events-none"
         style={{
-          background: "radial-gradient(circle, rgba(230,57,70,0.1) 0%, transparent 70%)",
+          background: "radial-gradient(circle, rgba(201,164,92,0.1) 0%, transparent 70%)",
           transform: "translateY(-50%)",
         }}
       />

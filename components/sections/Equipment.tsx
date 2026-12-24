@@ -1,6 +1,7 @@
 "use client";
 
 import Image from "next/image";
+import { useState } from "react";
 
 const equipment = [
   {
@@ -88,7 +89,7 @@ const equipment = [
 function EquipmentCard({ item }: { item: (typeof equipment)[0] }) {
   return (
     <div
-      className="rounded-xl overflow-hidden flex flex-col"
+      className="rounded-xl overflow-hidden flex flex-col w-full"
       style={{
         backgroundColor: "var(--bg-card)",
         border: "1px solid var(--color-border)",
@@ -96,7 +97,7 @@ function EquipmentCard({ item }: { item: (typeof equipment)[0] }) {
       }}
       onMouseEnter={(e) => {
         const el = e.currentTarget as HTMLElement;
-        el.style.borderColor = "rgba(230,57,70,0.4)";
+        el.style.borderColor = "rgba(201,164,92,0.4)";
         el.style.transform = "translateY(-4px)";
         el.style.boxShadow = "0 16px 40px rgba(0,0,0,0.35)";
       }}
@@ -146,7 +147,12 @@ function EquipmentCard({ item }: { item: (typeof equipment)[0] }) {
   );
 }
 
+// The home page shows the first six instruments and keeps the rest in the markup,
+// revealed by the button, so the full list stays crawlable without a long scroll.
+const INITIAL = 6;
+
 export default function Equipment() {
+  const [showAll, setShowAll] = useState(false);
   return (
     <section
       id="equipment"
@@ -167,16 +173,26 @@ export default function Equipment() {
         </div>
 
         <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
-          {equipment.map((item) => (
-            <EquipmentCard key={item.name} item={item} />
+          {equipment.map((item, i) => (
+            <div key={item.name} className={!showAll && i >= INITIAL ? "hidden" : "flex"}>
+              <EquipmentCard item={item} />
+            </div>
           ))}
         </div>
+
+        {!showAll && equipment.length > INITIAL && (
+          <div className="flex justify-center mt-10">
+            <button type="button" onClick={() => setShowAll(true)} className="btn-ghost-gold" style={{ background: "none", cursor: "pointer" }}>
+              Show all {equipment.length} instruments
+            </button>
+          </div>
+        )}
 
         <div
           className="mt-10 rounded-xl p-6 text-center"
           style={{
-            backgroundColor: "rgba(230,57,70,0.05)",
-            border: "1px solid rgba(230,57,70,0.15)",
+            backgroundColor: "rgba(201,164,92,0.05)",
+            border: "1px solid rgba(201,164,92,0.15)",
           }}
         >
           <p className="italic" style={{ color: "var(--color-muted)", fontSize: "0.9375rem" }}>

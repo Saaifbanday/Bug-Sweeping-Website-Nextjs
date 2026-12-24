@@ -30,7 +30,7 @@ export default function MoreArticles({ posts }: { posts: BlogPost[] }) {
               }}
               onMouseEnter={(e) => {
                 const el = e.currentTarget as HTMLElement;
-                el.style.borderColor = "rgba(230,57,70,0.35)";
+                el.style.borderColor = "rgba(201,164,92,0.35)";
                 el.style.transform = "translateY(-3px)";
               }}
               onMouseLeave={(e) => {

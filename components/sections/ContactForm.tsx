@@ -265,8 +265,8 @@ export default function ContactForm() {
             <div
               className="flex items-start gap-3 rounded-lg p-4"
               style={{
-                backgroundColor: "rgba(230,57,70,0.08)",
-                border: "1px solid rgba(230,57,70,0.25)",
+                backgroundColor: "rgba(201,164,92,0.08)",
+                border: "1px solid rgba(201,164,92,0.25)",
               }}
             >
               <AlertCircle size={18} style={{ color: "var(--color-accent)", flexShrink: 0, marginTop: "2px" }} />

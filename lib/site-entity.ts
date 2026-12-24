@@ -116,11 +116,14 @@ export const siteEntityGraph = {
       // nodes that already carry this property as a string under the same @id.
       logo: "https://www.bugsweepingtscm.com/images/logo/bug-sweep.png",
       description:
-        "Technical surveillance countermeasures across India: hidden cameras, listening devices and GPS trackers found, documented and reported.",
+        "Technical surveillance countermeasures in India and Dubai: hidden cameras, listening devices and GPS trackers found and documented. Dubai assignments are delivered through a licensed local partner firm.",
       email: "info@advancedetectiveagency.com",
       telephone: "+91-8882732221",
       foundingDate: "2021-11-18",
-      areaServed: { "@type": "Country", name: "India" },
+      areaServed: [
+        { "@type": "Country", name: "India" },
+        { "@type": "City", name: "Dubai", containedInPlace: { "@type": "Country", name: "United Arab Emirates" } },
+      ],
       memberOf: { "@type": "Organization", name: "World Association of Detectives" },
       founder: { "@id": PERSON_ID },
       sameAs: [
@@ -134,7 +137,7 @@ export const siteEntityGraph = {
           contactType: "customer service",
           telephone: "+91-8882732221",
           email: "info@advancedetectiveagency.com",
-          areaServed: "IN",
+          areaServed: ["IN", "AE"],
           availableLanguage: ["en", "hi"],
         },
       ],

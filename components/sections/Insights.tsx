@@ -53,9 +53,9 @@ export default function Insights() {
                 <span
                   className="text-xs font-semibold px-2.5 py-1 rounded-full"
                   style={{
-                    backgroundColor: "rgba(230,57,70,0.1)",
+                    backgroundColor: "rgba(201,164,92,0.1)",
                     color: "var(--color-accent)",
-                    border: "1px solid rgba(230,57,70,0.2)",
+                    border: "1px solid rgba(201,164,92,0.2)",
                   }}
                 >
                   {post.category}
