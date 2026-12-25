@@ -11,9 +11,9 @@ import Equipment from "@/components/sections/Equipment";
 import Insights from "@/components/sections/Insights";
 import { serializeJsonLd } from "@/lib/json-ld";
 
-const TITLE = "Bug Sweeping & TSCM in India and Dubai | Award-Winning";
+const TITLE = "Bug Sweeping & TSCM in India and Worldwide | Award-Winning";
 const DESCRIPTION =
-  "Bug sweeping and TSCM in India and Dubai, led by Hardesh Bhardwaj, Investigator of the Year 2026 (World Association of Detectives). Cameras, bugs, trackers.";
+  "Bug sweeping and TSCM in India, Dubai and worldwide, led by Hardesh Bhardwaj, Investigator of the Year 2026 (World Association of Detectives).";
 
 export const metadata: Metadata = {
   title: TITLE,
@@ -57,7 +57,7 @@ const jsonLd = {
     {
       "@type": "Service",
       "@id": "https://www.bugsweepingtscm.com/#service",
-      name: "Bug sweeping and TSCM services in India and Dubai",
+      name: "Bug sweeping and TSCM services in India, Dubai and other countries",
       serviceType: "Technical surveillance countermeasures",
       provider: { "@id": "https://www.bugsweepingtscm.com/#organization" },
       areaServed: [

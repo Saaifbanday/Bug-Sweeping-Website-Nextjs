@@ -8,7 +8,7 @@ const credentials = [
   { value: "Since 2013", label: "In practice" },
   { value: "3,000+", label: "Cases handled" },
   { value: "500+", label: "TSCM sweeps completed" },
-  { value: "India · Dubai", label: "Two countries served" },
+  { value: "Worldwide", label: "Assignments by arrangement" },
 ];
 
 export default function HomeHero() {
@@ -56,7 +56,7 @@ export default function HomeHero() {
               Bug sweeping and TSCM,
               <br />
               <span className="gold-text" style={{ fontStyle: "italic", fontWeight: 500 }}>
-                in India and Dubai.
+                in India and worldwide.
               </span>
             </h1>
 

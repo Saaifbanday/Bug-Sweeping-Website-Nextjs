@@ -52,7 +52,7 @@ export default function Footer() {
               className="text-xs leading-relaxed mb-5"
               style={{ color: "var(--color-muted)" }}
             >
-              Technical surveillance countermeasures in India and Dubai: hidden
+              Technical surveillance countermeasures in India and worldwide: hidden
               cameras, listening devices and GPS trackers found and documented. Led by
               the World Association of Detectives Investigator of the Year 2026.
             </p>
@@ -224,7 +224,7 @@ export default function Footer() {
                   className="text-sm"
                   style={{ color: "var(--color-muted)" }}
                 >
-                  India and Dubai
+                  India and worldwide
                   <br />
                   Delhi · Mumbai · Bengaluru · Dubai
                 </span>

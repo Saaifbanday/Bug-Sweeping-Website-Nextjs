@@ -8,6 +8,10 @@ const featured = ["delhi", "mumbai", "bengaluru", "hyderabad", "gurugram", "chen
 // Dubai wording follows the owner's confirmation of 25 December 2026: assignments are
 // delivered through a licensed local partner firm, and enquiries use the India number.
 // No Dubai office, address or local licence of this firm is claimed anywhere.
+const WORLD_WHATSAPP =
+  "https://wa.me/918882732221?text=" +
+  encodeURIComponent("Hello, I would like to discuss a bug sweep outside India.");
+
 const DUBAI_WHATSAPP =
   "https://wa.me/918882732221?text=" +
   encodeURIComponent("Hello, I would like to discuss a bug sweep in Dubai.");
@@ -22,7 +26,7 @@ export default function TwoCountries() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="max-w-3xl mb-14">
           <p className="eyebrow mb-5">Where we work</p>
-          <h2 className="section-title mb-6">One standard of work, in two countries</h2>
+          <h2 className="section-title mb-6">One standard of work, wherever you are</h2>
           <p className="section-subtitle" style={{ maxWidth: "44rem" }}>
             The sweep itself does not change with the address. What changes is everything around
             it: the law on covert recording, who you report a find to, and how access to a
@@ -30,7 +34,7 @@ export default function TwoCountries() {
           </p>
         </div>
 
-        <div className="grid lg:grid-cols-2 gap-6">
+        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
           {/* India */}
           <article className="lux-card p-7 sm:p-10 flex flex-col">
             <p className="eyebrow mb-4">India</p>
@@ -46,7 +50,7 @@ export default function TwoCountries() {
               address, whether an online complaint registers an FIR, and which helpline the state
               publishes.
             </p>
-            <ul className="grid grid-cols-2 sm:grid-cols-4 gap-2 mb-8">
+            <ul className="grid grid-cols-2 gap-2 mb-8">
               {lead.map((c) => (
                 <li key={c.slug}>
                   <Link
@@ -88,8 +92,8 @@ export default function TwoCountries() {
               anything is arranged.
             </p>
             <p className="mb-8" style={{ color: "var(--color-muted)", lineHeight: 1.8 }}>
-              Typical settings are offices and meeting rooms, villas and apartments, hotel suites
-              and vehicles. From the UAE, call or message{" "}
+              Offices, villas, apartments, hotel suites and vehicles. From the UAE, call or
+              message{" "}
               <a href="tel:+918882732221" style={{ color: "var(--color-accent-soft)" }}>
                 +91 888 273 2221
               </a>
@@ -101,9 +105,34 @@ export default function TwoCountries() {
                 <ArrowRight size={16} />
               </Link>
               <a href={DUBAI_WHATSAPP} target="_blank" rel="noopener noreferrer" className="btn-primary">
-                Discuss a Dubai assignment
+                Discuss Dubai
               </a>
             </div>
+          </article>
+
+          {/* Other countries. Owner confirmation, 25 Dec 2026 (site-facts row 17): assignments
+              elsewhere are arranged through contacts made in the World Association of Detectives. */}
+          <article className="lux-card p-7 sm:p-10 flex flex-col">
+            <p className="eyebrow mb-4">Worldwide</p>
+            <h3
+              className="font-display mb-4"
+              style={{ color: "var(--color-text)", fontSize: "1.875rem", fontWeight: 600, lineHeight: 1.2 }}
+            >
+              Other countries, by arrangement
+            </h3>
+            <p className="mb-5" style={{ color: "var(--color-muted)", lineHeight: 1.8 }}>
+              Assignments outside India and the UAE are arranged through investigators Hardesh
+              Bhardwaj knows through the World Association of Detectives, an international body
+              established in 1925.
+            </p>
+            <p className="mb-8" style={{ color: "var(--color-muted)", lineHeight: 1.8 }}>
+              The scope, the timing and the local rules on recording and reporting are agreed with
+              you before anything is booked.
+            </p>
+            <a href={WORLD_WHATSAPP} target="_blank" rel="noopener noreferrer" className="btn-primary mt-auto self-start">
+              Discuss another country
+              <ArrowRight size={16} />
+            </a>
           </article>
         </div>
       </div>

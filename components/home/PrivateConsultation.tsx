@@ -67,7 +67,7 @@ export default function PrivateConsultation() {
           ))}
         </ul>
         <p className="text-sm mt-6" style={{ color: "var(--color-muted)" }}>
-          Enquiries from Dubai and the wider UAE use the same number.
+          Enquiries from outside India, including Dubai, use the same number.
         </p>
       </div>
     </section>
