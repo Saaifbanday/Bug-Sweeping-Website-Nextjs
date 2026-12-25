@@ -95,15 +95,15 @@ export default function TwoCountries() {
               </a>
               .
             </p>
-            <a
-              href={DUBAI_WHATSAPP}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="btn-primary mt-auto self-start"
-            >
-              Discuss a Dubai assignment
-              <ArrowRight size={16} />
-            </a>
+            <div className="flex flex-wrap gap-3 mt-auto">
+              <Link href="/locations/dubai" className="btn-ghost-gold">
+                The Dubai guide
+                <ArrowRight size={16} />
+              </Link>
+              <a href={DUBAI_WHATSAPP} target="_blank" rel="noopener noreferrer" className="btn-primary">
+                Discuss a Dubai assignment
+              </a>
+            </div>
           </article>
         </div>
       </div>

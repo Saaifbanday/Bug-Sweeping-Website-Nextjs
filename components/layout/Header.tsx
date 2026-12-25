@@ -12,6 +12,7 @@ const WHATSAPP = "https://wa.me/918882732221";
 // The index page leads, so every page links to it and the city list has a parent.
 const locations = [
   { label: "All locations across India", href: "/locations" },
+  { label: "Bug Sweeping Services in Dubai, UAE", href: "/locations/dubai" },
   ...cities.map((c) => ({
     label: `Bug Sweeping Services in ${c.city}`,
     href: `/locations/${c.slug}`,

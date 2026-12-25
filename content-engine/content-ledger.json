@@ -4203,5 +4203,59 @@
     "date_modified": "",
     "notes": "Created 2 Oct 2026. No purpose-built hidden camera, concealed recording device or GPS tracker case was found anywhere in Vadodara district across the last five years; every verifiable local case is mobile phone recording, and the page says so plainly. The April 2025 Kalyannagar case is used because it also demonstrates that locality names do not track station names, the incident being reported in the Fatehgunj area and registered at Sayajigunj. A 2019 Gotri swimming pool case was excluded as outside the five year window and because the reported section, IPC 365(c), does not exist. No station count published: the commissionerate's own crime reporting page still describes a twenty-one station structure predating the 2020 additions while its 30 September 2026 telephone list gives more, and duplicate inspector posts at one station cause automated counts to overcount. Deliberately excluded as unverifiable or stale: the thirty five per cent power transmission equipment share and the Vadodara Stock Exchange, both from an unmaintained district economy page; any petrochemical production share; Nandesari unit counts, where the association's own 2000+ figure refers to the regional hazardous waste catchment rather than units on the estate; largest industrial estate in Asia, false on GIDC's own areas; third largest city and all population figures, which the sources disagree on; and city crime statistics, the official page not having been updated since June 2021. Commissionerate dated to October 1981 from the force's own incumbency chart, with the 1971 and 1992 dates flagged as belonging to a central excise commissionerate. Industrial naming checked: Hitachi Energy rather than ABB at Maneja and Savli, Alstom rather than Bombardier at Savli, GAIL Vaghodia described as LPG and naphtha rather than petrochemical, and Halol and Panelav noted as Panchmahal rather than Vadodara. Nizampura's covering station and Por-Ramangamdi GIDC were left unstated because no official or named source confirmed them.",
     "revisions": []
+  },
+  {
+    "slug": "locations/dubai",
+    "canonical_url": "https://www.bugsweepingtscm.com/locations/dubai",
+    "page_type": "location-page",
+    "location": {
+      "city": "Dubai",
+      "district": "Dubai",
+      "state": "Dubai (emirate), United Arab Emirates"
+    },
+    "primary_keyword": "bug sweeping in dubai",
+    "secondary_keywords": [
+      "tscm dubai",
+      "hidden camera law uae",
+      "is gps tracking illegal in uae",
+      "who to call if you find a hidden camera in dubai",
+      "cameras in dubai hotel rooms",
+      "difc data protection hidden camera"
+    ],
+    "h2_outline": [
+      "How a Dubai assignment is arranged",
+      "What UAE law says about hidden devices",
+      "If you find a device in Dubai",
+      "Hotels, hotel apartments and holiday homes",
+      "Offices in the DIFC and the free zones",
+      "Areas covered across Dubai",
+      "What a sweep covers",
+      "What a check can and cannot establish",
+      "Frequently asked questions"
+    ],
+    "structure_pattern": "International hub on a dedicated route (not the India city template, which carries Indian-law links and an unconfirmed written-report step): answer box, arrangement and regulator, statute-to-device mapping table, find-a-device steps, regulator hotel requirements, free-zone regime, grouped district table, method, limits, FAQ with FAQPage schema, consultation band",
+    "compared_against": [
+      "/locations/mumbai (template structure only)"
+    ],
+    "main_device": "Article 44 act-to-device mapping table",
+    "information_gain": "Article 44 of Federal Decree-Law No. 34 of 2021 (English text hosted by ADGM) names location tracking as its own privacy offence (item 5), so a GPS tracker is not a grey area, and covers keeping photos as well as taking them; penalty at least six months and/or AED 150,000 to 500,000, with a modification-to-defame tier of one year and/or AED 250,000 to 500,000. Al Ameen's own site lists 8004444 and WhatsApp +971 54 800 4444, while most secondary sources still print 8004888. SIRA hotel requirements v4.1 (27 Feb 2023) cover vacation homes and hotel apartments, list only shared-area camera positions, and require 31 days of retention. The SIRA legal library lists Law 12 of 2016, Law 3 of 2018 and Resolution 1 of 2026 issuing the executive regulation, which explains the partner-delivery model honestly. Dubai Police contact page confirms 999 and 901.",
+    "internal_links_out": [
+      "/",
+      "/services",
+      "/meet-the-founder",
+      "/locations"
+    ],
+    "gate_decision": "NEW international hub. Owner asked on 25 Dec 2026 to cover all Dubai areas the way India cities were covered. Areas are carried in one grouped district table on the hub rather than as per-area URLs: no area-specific verified facts exist yet, and near-identical per-area pages are the doorway pattern. Separate area pages are held until a district has distinct verified material; DIFC is the first candidate (own data protection law and commissioner), but its material is currently one section, not a page.",
+    "status": "published",
+    "review": {
+      "status": "awaiting",
+      "reviewer": "Hardesh Bhardwaj",
+      "date": "",
+      "approved_version": ""
+    },
+    "date_published": "2026-12-25",
+    "date_modified": "2026-12-25",
+    "notes": "Omitted under verify-or-omit: Article 431 of Decree-Law 31 of 2021 (official portal returned 403 and no official copy was reached); the federal PDPL free-zone exclusion (secondary sources only); Law 12 of 2016 scope and licensing articles (the SIRA PDF is a scan with no text layer, so the page names the law and the regulator without quoting articles); the eCrime platform URL (ecrimehub.gov.ae blocked by Cloudflare, so the page names only the Make a Report service seen on dubaipolice.gov.ae); jammer and TDRA import rules (secondary only); any Dubai police station or area jurisdiction mapping. No Dubai office, address, licence or partner name is claimed (site-facts rows 14 and 15). The legal note tells readers to consult a UAE-licensed lawyer.",
+    "revisions": []
   }
 ]

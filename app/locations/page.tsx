@@ -168,6 +168,32 @@ export default function LocationsIndexPage() {
           </div>
         </section>
 
+        {/* Outside India. Dubai work is delivered through a licensed local partner firm. */}
+        <section className="pt-16" style={{ backgroundColor: "var(--bg-primary)" }}>
+          <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <Link
+              href="/locations/dubai"
+              className="lux-card flex flex-col sm:flex-row sm:items-center justify-between gap-5 p-7 sm:p-9"
+              style={{ textDecoration: "none", borderColor: "var(--color-gold-line)" }}
+            >
+              <span>
+                <span className="eyebrow block mb-2">Outside India</span>
+                <span className="font-display block mb-2" style={{ color: "var(--color-text)", fontSize: "1.75rem", fontWeight: 600 }}>
+                  Bug sweeping in Dubai, UAE
+                </span>
+                <span className="block" style={{ color: "var(--color-muted)", maxWidth: "40rem" }}>
+                  Delivered through a licensed local partner firm. The Dubai guide covers what UAE
+                  law says about hidden devices and who to call there if you find one.
+                </span>
+              </span>
+              <span className="btn-primary shrink-0 self-start sm:self-auto">
+                Dubai guide
+                <ArrowRight size={16} />
+              </span>
+            </Link>
+          </div>
+        </section>
+
         <section className="py-16" style={{ backgroundColor: "var(--bg-primary)" }}>
           <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
             {groups.map((group) => (

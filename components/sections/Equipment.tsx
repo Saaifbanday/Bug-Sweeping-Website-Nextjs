@@ -14,13 +14,13 @@ const equipment = [
     image: "/images/equipment/ORION-2.4.png-removebg-preview.png",
     name: "REI ORION 2.4 Non-Linear Junction Detector",
     description:
-      "Detects electronic components as tiny as a grain of rice — even when the device is completely powered off. Vital for locating eavesdropping devices hidden inside furniture, light fixtures, or ordinary household items.",
+      "Detects electronic components as tiny as a grain of rice, even when the device is completely powered off. Vital for locating eavesdropping devices hidden inside furniture, light fixtures, or ordinary household items.",
   },
   {
     image: "/images/equipment/eqt-nljd-1.jpg-removebg-preview.png",
     name: "Handheld Non-Linear Junction Detector (NLJD)",
     description:
-      "Identifies all kinds of electronics — active, inactive, or powered down. Detects mobile phones, tracking devices, hidden microphones, covert cameras, digital recorders, SIM cards, and any electronic circuit or microchip.",
+      "Identifies all kinds of electronics: active, inactive, or powered down. Detects mobile phones, tracking devices, hidden microphones, covert cameras, digital recorders, SIM cards, and any electronic circuit or microchip.",
   },
   {
     image: "/images/equipment/andre-advanced-kit.webp",
@@ -39,7 +39,7 @@ const equipment = [
     image: "/images/equipment/193.png",
     name: "FLIR Infrared Thermal Camera",
     description:
-      "Detects active heat signatures from bugging devices hidden inside walls, ceilings, floors, furniture, light fixtures, pillows, stuffed toys, or air vents — regardless of location.",
+      "Detects active heat signatures from bugging devices hidden inside walls, ceilings, floors, furniture, light fixtures, pillows, stuffed toys, or air vents, regardless of location.",
   },
   {
     image: "/images/equipment/vpc.jpg-removebg-preview.png",
@@ -58,13 +58,13 @@ const equipment = [
     image: "/images/equipment/7082.png",
     name: "Video Borescope",
     description:
-      "Visually inspects inside air vents, vehicle dashboards, behind furniture, and above cabinets. An essential tool for any thorough bug sweep — used to detect hidden microphones or covert cameras in hard-to-reach places.",
+      "Visually inspects inside air vents, vehicle dashboards, behind furniture, and above cabinets. An essential tool for any thorough bug sweep, used to detect hidden microphones or covert cameras in hard-to-reach places.",
   },
   {
     image: "/images/equipment/eqt-camera-detector.jpg-removebg-preview.png",
     name: "Hidden Camera Detector",
     description:
-      "Engineered to uncover concealed cameras including ultra-small pinhole types — powered on or off. Uses reverse reflection technology to spot lenses even behind tinted glass, detectable up to 60 feet away.",
+      "Engineered to uncover concealed cameras including ultra-small pinhole types, powered on or off. Uses reverse reflection technology to spot lenses even behind tinted glass, detectable up to 60 feet away.",
   },
   {
     image: "/images/equipment/gps-tracker.png",
