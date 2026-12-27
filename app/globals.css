@@ -386,3 +386,92 @@ body {
     transform: none;
   }
 }
+
+/* ── Floating contact dock (every page) ── */
+.contact-dock {
+  position: fixed;
+  right: max(1rem, env(safe-area-inset-right));
+  bottom: max(1rem, env(safe-area-inset-bottom));
+  z-index: 60;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 0.75rem;
+}
+@media (min-width: 640px) {
+  .contact-dock { right: 1.75rem; bottom: 1.75rem; }
+}
+.contact-dock-menu {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 0.625rem;
+  opacity: 0;
+  transform: translateY(10px) scale(0.98);
+  transform-origin: bottom right;
+  pointer-events: none;
+  transition: opacity 0.2s ease, transform 0.2s ease;
+}
+.contact-dock[data-open="true"] .contact-dock-menu {
+  opacity: 1;
+  transform: none;
+  pointer-events: auto;
+}
+.contact-dock-option {
+  display: flex;
+  align-items: center;
+  gap: 0.875rem;
+  min-width: 15rem;
+  padding: 0.75rem 1.25rem 0.75rem 0.75rem;
+  border-radius: 999px;
+  background: rgba(11, 18, 34, 0.96);
+  border: 1px solid var(--color-gold-line);
+  box-shadow: 0 14px 40px rgba(0, 0, 0, 0.45);
+  backdrop-filter: blur(10px);
+  text-decoration: none;
+  transition: border-color 0.2s, transform 0.2s;
+}
+.contact-dock-option:hover { border-color: var(--color-accent); transform: translateX(-2px); }
+.contact-dock-option:focus-visible { outline: 2px solid var(--color-accent-soft); outline-offset: 3px; }
+.contact-dock-icon {
+  flex: 0 0 auto;
+  width: 2.5rem;
+  height: 2.5rem;
+  border-radius: 999px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(145deg, #e3c98e 0%, #c9a45c 55%, #a8843f 100%);
+  color: var(--color-on-accent);
+}
+.contact-dock-icon-wa { background: #25d366; color: #fff; }
+.contact-dock-text { display: flex; flex-direction: column; line-height: 1.25; }
+.contact-dock-label { color: var(--color-text); font-weight: 700; font-size: 0.9375rem; }
+.contact-dock-sub { color: var(--color-muted); font-size: 0.8125rem; }
+.contact-dock-toggle {
+  position: relative;
+  width: 3.75rem;
+  height: 3.75rem;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  cursor: pointer;
+  color: var(--color-on-accent);
+  background: linear-gradient(145deg, #e3c98e 0%, #c9a45c 55%, #a8843f 100%);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.45), 0 0 0 6px rgba(201, 164, 92, 0.14);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.contact-dock-toggle:hover { transform: translateY(-2px); box-shadow: 0 14px 36px rgba(0, 0, 0, 0.5), 0 0 0 8px rgba(201, 164, 92, 0.18); }
+.contact-dock-toggle:focus-visible { outline: 2px solid var(--color-accent-soft); outline-offset: 4px; }
+.contact-dock-toggle-icon {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: opacity 0.18s ease, transform 0.18s ease;
+}
+.contact-dock-toggle-icon[data-show="false"] { opacity: 0; transform: rotate(-45deg) scale(0.8); }
+@media (prefers-reduced-motion: reduce) {
+  .contact-dock-menu, .contact-dock-option, .contact-dock-toggle, .contact-dock-toggle-icon { transition: none; }
+}
+@media print { .contact-dock { display: none; } }

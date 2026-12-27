@@ -3,6 +3,7 @@ import { Inter, Playfair_Display } from "next/font/google";
 import "./globals.css";
 import { siteEntityGraph } from "@/lib/site-entity";
 import { serializeJsonLd } from "@/lib/json-ld";
+import ContactDock from "@/components/ui/ContactDock";
 
 const inter = Inter({
   variable: "--font-inter",
@@ -69,7 +70,10 @@ export default function RootLayout({
           dangerouslySetInnerHTML={{ __html: serializeJsonLd(siteEntityGraph) }}
         />
       </head>
-      <body className="min-h-full flex flex-col antialiased">{children}</body>
+      <body className="min-h-full flex flex-col antialiased">
+        {children}
+        <ContactDock />
+      </body>
     </html>
   );
 }
