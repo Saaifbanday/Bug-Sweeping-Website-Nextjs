@@ -12,6 +12,13 @@ const facts = [
   { term: "Earlier", detail: "Delegate at the 99th Annual Conference, Kuala Lumpur, 2024" },
 ];
 
+const fspdFacts = [
+  { term: "Association", detail: "FSPD, Fachverband Schweizerischer Privat-Detektive, Zurich" },
+  { term: "Founded", detail: "1952" },
+  { term: "Admitted", detail: "3 November 2026, as an International Member" },
+  { term: "Signed by", detail: "Christian Mönch, President" },
+];
+
 export default function Recognition() {
   return (
     <section
@@ -76,6 +83,84 @@ export default function Recognition() {
               See the photographs and documents
               <ArrowRight size={16} />
             </Link>
+          </div>
+        </div>
+
+        {/* FSPD membership. Certificate published at /portfolio; the association's founding
+            year and Zurich seat are confirmed on fspd.ch. site-facts.md rows 18 and 19. */}
+        <div
+          className="mt-20 sm:mt-24 pt-16 sm:pt-20 grid lg:grid-cols-12 gap-12 lg:gap-16 items-center"
+          style={{ borderTop: "1px solid var(--color-gold-line)" }}
+        >
+          <div className="lg:col-span-6">
+            <p className="eyebrow mb-5">Professional membership, Switzerland</p>
+            <h3
+              className="font-display mb-6"
+              style={{ fontSize: "clamp(1.625rem, 3vw, 2.25rem)", fontWeight: 600, lineHeight: 1.2, color: "var(--color-text)" }}
+            >
+              International Member of the Association of Swiss Private Investigators
+            </h3>
+            <p className="mb-8" style={{ color: "var(--color-muted)", fontSize: "1.0625rem", lineHeight: 1.85 }}>
+              The FSPD has represented private investigators in Switzerland since 1952. Hardesh
+              Bhardwaj was admitted as an International Member in November 2026. Members pledge
+              to follow the association&apos;s code of ethics, discretion and integrity.
+            </p>
+
+            <dl className="mb-10" style={{ borderTop: "1px solid var(--color-border)" }}>
+              {fspdFacts.map((f) => (
+                <div
+                  key={f.term}
+                  className="grid sm:grid-cols-3 gap-1 sm:gap-6 py-4"
+                  style={{ borderBottom: "1px solid var(--color-border)" }}
+                >
+                  <dt className="eyebrow" style={{ paddingTop: "0.2rem" }}>
+                    {f.term}
+                  </dt>
+                  <dd className="sm:col-span-2" style={{ color: "var(--color-text)", fontSize: "1.0625rem" }}>
+                    {f.detail}
+                  </dd>
+                </div>
+              ))}
+            </dl>
+
+            <a
+              href="/portfolio/fspd-membership-certificate.pdf"
+              target="_blank"
+              rel="noopener"
+              className="btn-ghost-gold"
+            >
+              View the membership certificate
+              <ArrowRight size={16} />
+            </a>
+          </div>
+
+          <div className="lg:col-span-6">
+            <a
+              href="/portfolio/fspd-membership-certificate.pdf"
+              target="_blank"
+              rel="noopener"
+              className="block relative mx-auto"
+              style={{ maxWidth: "36rem" }}
+              aria-label="Open the FSPD membership certificate (PDF)"
+            >
+              <span
+                aria-hidden="true"
+                className="absolute rounded-xl"
+                style={{ inset: 0, transform: "translate(14px, 14px)", border: "1px solid var(--color-gold-line)" }}
+              />
+              <span
+                className="relative block rounded-xl overflow-hidden aspect-[1600/1131]"
+                style={{ border: "1px solid var(--color-gold-line)", boxShadow: "0 30px 60px -30px rgba(0,0,0,0.7)" }}
+              >
+                <Image
+                  src="/images/home/fspd-certificate.webp"
+                  alt="Certificate of Membership naming Hardesh Bhardwaj of ADA Advance Detective Agency an International Member of the Association of Swiss Private Investigators FSPD, admitted 3 November 2026, signed by President Christian Mönch"
+                  fill
+                  sizes="(max-width: 1024px) 100vw, 36rem"
+                  className="object-cover"
+                />
+              </span>
+            </a>
           </div>
         </div>
       </div>

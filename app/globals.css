@@ -475,3 +475,44 @@ body {
   .contact-dock-menu, .contact-dock-option, .contact-dock-toggle, .contact-dock-toggle-icon { transition: none; }
 }
 @media print { .contact-dock { display: none; } }
+
+/* ── Press coverage (home) ── */
+.press-lead {
+  background: linear-gradient(135deg, rgba(201,164,92,0.10), rgba(201,164,92,0.02) 60%);
+  border: 1px solid var(--color-gold-line);
+  transition: border-color 0.25s ease, transform 0.25s ease;
+}
+.press-lead:hover { border-color: var(--color-accent); transform: translateY(-2px); }
+.press-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  border-top: 1px solid var(--color-border);
+  border-left: 1px solid var(--color-border);
+}
+@media (min-width: 768px) { .press-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+.press-grid > li { border-right: 1px solid var(--color-border); border-bottom: 1px solid var(--color-border); }
+.press-mark {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.6rem;
+  height: 100%;
+  min-height: 8.5rem;
+  padding: 1.5rem 1rem;
+  text-align: center;
+  opacity: 0.82;
+  transition: opacity 0.2s ease, background-color 0.2s ease;
+}
+a.press-mark:hover, a.press-mark:focus-visible { opacity: 1; background-color: rgba(201,164,92,0.06); }
+.press-mark-meta {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  font-size: 0.68rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--color-muted);
+}
+a.press-mark:hover .press-mark-meta { color: var(--color-accent); }
+.press-mark-more { opacity: 1; }

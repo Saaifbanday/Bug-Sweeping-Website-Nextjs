@@ -71,6 +71,13 @@ const galleryItems = [
 
 const certifications = [
   {
+    title: "Certificate of Membership, International Member",
+    issuer: "Association of Swiss Private Investigators FSPD · Zurich, Switzerland · 3 November 2026",
+    detail: "Admitted as an International Member of the FSPD, founded 1952. Signed by Christian Mönch, President.",
+    preview: "/portfolio/fspd-certificate-preview.png",
+    file: "/portfolio/fspd-membership-certificate.pdf",
+  },
+  {
     title: "Certificate of Attendance, 101st W.A.D. Annual Conference",
     issuer: "World Association of Detectives · Cannes, France · 2–6 September 2026",
     detail: "6 Continuing Education Units (CEUs), signed by Bob Heales (Executive Director) and Phillip Ryffel (President).",
@@ -380,7 +387,7 @@ export default function PortfolioPage() {
             </p>
           </div>
 
-          <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+          <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
             {certifications.map((cert) => (
               <a key={cert.file} href={cert.file} target="_blank" rel="noopener noreferrer">
                 <HoverCard className="card overflow-hidden h-full flex flex-col">

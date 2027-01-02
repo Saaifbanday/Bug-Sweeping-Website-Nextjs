@@ -3,6 +3,7 @@ import Header from "@/components/layout/Header";
 import Footer from "@/components/layout/Footer";
 import HomeHero from "@/components/home/HomeHero";
 import Recognition from "@/components/home/Recognition";
+import PressCoverage from "@/components/home/PressCoverage";
 import TwoCountries from "@/components/home/TwoCountries";
 import ServiceIndex from "@/components/home/ServiceIndex";
 import SweepMethod from "@/components/home/SweepMethod";
@@ -84,6 +85,7 @@ export default function HomePage() {
       <main className="flex-1">
         <HomeHero />
         <Recognition />
+        <PressCoverage />
         <TwoCountries />
         <ServiceIndex />
         <SweepMethod />

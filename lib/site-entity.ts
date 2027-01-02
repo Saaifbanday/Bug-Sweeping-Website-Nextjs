@@ -159,6 +159,14 @@ export const siteEntityGraph = {
       image: "https://www.bugsweepingtscm.com/portfolio/award-ceremony-hero.jpg",
       worksFor: { "@id": ORG_ID },
       award: "Investigator of the Year 2026, World Association of Detectives",
+      // FSPD membership is personal (certificate names Hardesh Bhardwaj). site-facts.md row 18.
+      memberOf: {
+        "@type": "Organization",
+        name: "Association of Swiss Private Investigators FSPD",
+        alternateName: "Fachverband Schweizerischer Privat-Detektive",
+        url: "https://fspd.ch/",
+        foundingDate: "1952",
+      },
       knowsAbout: [
         "Technical surveillance countermeasures",
         "Hidden camera detection",
